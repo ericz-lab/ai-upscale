@@ -2,10 +2,11 @@
 # (docs/app-packages.md, spec 2). Change it here, then `space app build ai-upscale`.
 spec: 2
 name: ai-upscale
-version: 0.1.2
+version: 0.1.3
 title: AI Upscale
 description: "Enlarge a picture 2x or 4x: the Space's picture model redraws it part by part, then the parts are matched to the original's position and colors and joined."
 icon: icon.svg
+repo: https://github.com/ericz-lab/ai-upscale.git
 requires:
   spaceApi: 1
   bun: 1.3.0
